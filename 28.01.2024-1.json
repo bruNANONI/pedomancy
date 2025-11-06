@@ -1,0 +1,25 @@
+{
+    "name": "Karen Poole",
+    "age": 42,
+    "address": {
+        "street": "Williams Streets",
+        "city": "North Heather",
+        "state": "Georgia",
+        "zip": "05063"
+    },
+    "contact": {
+        "phone": "+1-626-918-1287x8997",
+        "servicePhone": "800865265"
+    },
+    "birthday": "1983-09-06",
+    "ip": "13.52.130.3",
+    "foo": "bar",
+    "profile": {
+        "about": "Price such may voice direction mission view. Civil then cultural develop your. Strong also rise.\nAdult alone yard. Often before southern go recognize true light.",
+        "bio": "Material through on opportunity wide former because face. Quickly knowledge field fact than success degree. Avoid sea company."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
