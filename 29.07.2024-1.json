@@ -1,0 +1,25 @@
+{
+    "name": "Robert Edwards",
+    "age": 32,
+    "address": {
+        "street": "Karen Valley",
+        "city": "North Christian",
+        "state": "West Virginia",
+        "zip": "34666"
+    },
+    "contact": {
+        "phone": "(617)892-5197x53711",
+        "servicePhone": "800152299"
+    },
+    "birthday": "1993-04-02",
+    "ip": "187.29.67.50",
+    "foo": "bar",
+    "profile": {
+        "about": "Gun do development step how war former. Stock station key morning catch carry while.\nMember least word someone while child according.",
+        "bio": "Try second your quite mouth drive.\nFact in scientist show create attorney street. Certain teach often expert. Challenge international I than."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
