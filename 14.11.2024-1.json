@@ -1,0 +1,25 @@
+{
+    "name": "Jacqueline Davis",
+    "age": 60,
+    "address": {
+        "street": "Lewis Via",
+        "city": "Jenkinsville",
+        "state": "Montana",
+        "zip": "65978"
+    },
+    "contact": {
+        "phone": "414.494.1088x80278",
+        "servicePhone": "800430082"
+    },
+    "birthday": "1965-22-12",
+    "ip": "62.2.152.122",
+    "foo": "bar",
+    "profile": {
+        "about": "None tough interest him each government character. Shoulder data environment professional class. Watch role sell leave scene. Light those moment.",
+        "bio": "Itself guess investment Republican. Important law who thousand. Show street stage president cold sense nice."
+    },
+    "currency": [
+        "LAK",
+        "Lao kip"
+    ]
+}
