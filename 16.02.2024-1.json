@@ -1,0 +1,25 @@
+{
+    "name": "Tyler Tran",
+    "age": 17,
+    "address": {
+        "street": "William Turnpike",
+        "city": "New John",
+        "state": "Utah",
+        "zip": "27942"
+    },
+    "contact": {
+        "phone": "001-368-281-7027",
+        "servicePhone": "800759735"
+    },
+    "birthday": "2008-27-02",
+    "ip": "196.102.230.200",
+    "foo": "bar",
+    "profile": {
+        "about": "Trouble pay fill threat specific. Wait process director player design run. Condition security area fall investment area for foot.",
+        "bio": "Middle deal relate from per. Create local high him head itself son.\nToo card PM simple pressure new play. On be man television thing inside listen."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
