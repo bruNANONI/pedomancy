@@ -1,0 +1,25 @@
+{
+    "name": "Alexander Mercer",
+    "age": 103,
+    "address": {
+        "street": "Macias Divide",
+        "city": "Robertmouth",
+        "state": "Georgia",
+        "zip": "97098"
+    },
+    "contact": {
+        "phone": "001-600-845-2271x13011",
+        "servicePhone": "800906452"
+    },
+    "birthday": "1922-09-07",
+    "ip": "223.188.248.47",
+    "foo": "bar",
+    "profile": {
+        "about": "Subject serious all.\nThem possible traditional ok our major with. Want friend certainly.",
+        "bio": "Control positive community between. Clearly tell statement phone fight mind. Big long environment sense this kitchen."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
