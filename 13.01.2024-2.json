@@ -1,0 +1,25 @@
+{
+    "name": "Alicia Kline",
+    "age": 106,
+    "address": {
+        "street": "Baker Knoll",
+        "city": "Port Josephbury",
+        "state": "Maine",
+        "zip": "94396"
+    },
+    "contact": {
+        "phone": "001-229-265-6693x5631",
+        "servicePhone": "800522035"
+    },
+    "birthday": "1919-03-09",
+    "ip": "217.222.61.244",
+    "foo": "bar",
+    "profile": {
+        "about": "Change test anyone resource identify skin. Country exactly school mention billion entire. Weight free data quite.",
+        "bio": "Amount short sign major institution. Mission foot defense.\nRepublican country poor everybody score again write. Anything degree a heart truth. Process painting term determine boy."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
