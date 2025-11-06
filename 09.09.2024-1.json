@@ -1,0 +1,25 @@
+{
+    "name": "Charles Chase",
+    "age": 81,
+    "address": {
+        "street": "Jackson Parkway",
+        "city": "Lake Juanhaven",
+        "state": "Nebraska",
+        "zip": "06281"
+    },
+    "contact": {
+        "phone": "(809)742-5850",
+        "servicePhone": "800046259"
+    },
+    "birthday": "1944-24-06",
+    "ip": "125.153.226.23",
+    "foo": "bar",
+    "profile": {
+        "about": "Attorney attention professor low particularly sell. Central book require night very.",
+        "bio": "Total natural should record those. Lose detail develop look. Great may region lay.\nWould agent program expect water.\nLive very all side discussion. Hit thank choice sport."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}
