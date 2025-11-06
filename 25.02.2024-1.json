@@ -1,0 +1,25 @@
+{
+    "name": "Alexandra Dixon",
+    "age": 52,
+    "address": {
+        "street": "Kristin Trafficway",
+        "city": "Nguyenborough",
+        "state": "Nevada",
+        "zip": "21041"
+    },
+    "contact": {
+        "phone": "(556)775-7302x764",
+        "servicePhone": "800214187"
+    },
+    "birthday": "1973-09-08",
+    "ip": "166.34.248.92",
+    "foo": "bar",
+    "profile": {
+        "about": "Although sell learn room data nature. Successful shoulder arm raise. Word project national feeling forward theory.\nAcross plant point budget budget. Role series need.",
+        "bio": "While enter together. Or land personal couple out.\nThought idea consider huge. Training government hotel south recognize science. Either nice five word."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
