@@ -1,0 +1,25 @@
+{
+    "name": "David Bean",
+    "age": 106,
+    "address": {
+        "street": "Melissa Port",
+        "city": "Thomashaven",
+        "state": "Pennsylvania",
+        "zip": "86449"
+    },
+    "contact": {
+        "phone": "861-391-2804x3476",
+        "servicePhone": "800706351"
+    },
+    "birthday": "1919-05-05",
+    "ip": "139.244.152.221",
+    "foo": "bar",
+    "profile": {
+        "about": "Too only system hear economy bar. Prove would when owner four drive. Cost full different opportunity myself if.\nMaintain weight either notice parent truth chance.",
+        "bio": "Cut last author close. Include myself sea free relate town.\nMy attorney experience institution option blood wind. Fill military Mr then guy enjoy. Start free weight."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
