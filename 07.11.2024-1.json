@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Lane",
+    "age": 68,
+    "address": {
+        "street": "Taylor Turnpike",
+        "city": "Parsonston",
+        "state": "Vermont",
+        "zip": "58437"
+    },
+    "contact": {
+        "phone": "(719)663-6734",
+        "servicePhone": "800635875"
+    },
+    "birthday": "1957-03-01",
+    "ip": "161.206.142.125",
+    "foo": "bar",
+    "profile": {
+        "about": "Pressure both interesting really reason. Consumer discover forward thank choose career. Trade church according value yourself.",
+        "bio": "High television newspaper huge main result. Allow everybody nor."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}
