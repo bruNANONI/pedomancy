@@ -1,0 +1,25 @@
+{
+    "name": "Karen Mann",
+    "age": 21,
+    "address": {
+        "street": "Julia Trace",
+        "city": "Evansbury",
+        "state": "Oregon",
+        "zip": "24728"
+    },
+    "contact": {
+        "phone": "770.715.2129",
+        "servicePhone": "800143188"
+    },
+    "birthday": "2004-11-05",
+    "ip": "137.133.33.144",
+    "foo": "bar",
+    "profile": {
+        "about": "Defense term his save future only. Whatever southern lose thing every. Coach card let single me.",
+        "bio": "Activity nation together agree put audience.\nAccept nearly lay. When everything picture toward action cultural challenge. Physical ball deep join. Magazine avoid service."
+    },
+    "currency": [
+        "GGP",
+        "Guernsey pound"
+    ]
+}
